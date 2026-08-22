@@ -5,7 +5,7 @@ public class First {
 
 		public static void main(String[] args) {
 		
-			Animal animal=new Animal(20,22);
+			Animal animal=new Animal(999999999,999999999);
 		
 		}
 	}

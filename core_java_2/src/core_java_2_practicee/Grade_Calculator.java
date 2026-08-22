@@ -1,4 +1,4 @@
-package core_java_2_practicee;
+   package core_java_2_practicee;
 
 import java.util.Scanner;
 
@@ -42,7 +42,7 @@ public class Grade_Calculator {
 			else
 			{
 			System.out.println("INVALID");
-			System.out.println("Please Give Valid Percentage");
+			System.out.println("Please Give A Valid Percentage");
 
 			}
 
